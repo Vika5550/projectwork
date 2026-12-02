@@ -1,14 +1,28 @@
-<html>
-  <head>
-    <style> .header {width:100%; height:35px; background:pink; text-align:center;font-size:25px; font-weight:bold;9}
-      .main {width:100%; height:100px;background:#f2d8f1; </style>  
-  </head>
 <body>
-  <div class="header"> 
- портфоліо
-  </div>
-  <div class="main">
-   інформація 
-  </div>
-  </body>
+
+  <table>
+    <tr>
+      <td colspan="3" class="heder">Портфоліо</td>
+    </tr>
+
+    <tr>
+      <td class="menu">Про мене</td>
+      <td class="menu">ksle</td>
+      <td class="menu">neje</td>
+    </tr>
+
+    <tr>
+      <td class="photo">фото</td>
+      <td colspan="2" class="info">
+        Єременко Вікторія
+        учениця 2 лінгвістичного 2 курс
+        ніжинського міського ліцею<br>
+      </td>
+    </tr>
+
+      <td colspan="3" class="email">Email: iskejwi72828@gmail.com</td>
+    </tr>
+  </table>
+
+</body>
 </html>
